@@ -1,0 +1,6 @@
+{
+  "name": "Agnes Creator Studio",
+  "description": "A Bring-Your-Own-Key creative studio for generating AI images and videos and enhancing prompts with your own Agnes AI API key.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
